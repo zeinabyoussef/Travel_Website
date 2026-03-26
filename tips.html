@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Travel Tips - TourX</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+
+header {
+    background-color: #0471ac;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+
+h2.main-title {
+    text-align: center;
+    margin: 30px 0;
+    color: #0471ac;
+}
+
+
+.tips-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+
+.tip-card {
+    background: white;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+.tip-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+
+.tip-content {
+    padding: 15px;
+}
+
+.tip-content h3 {
+    color: #0471ac;
+}
+
+.tip-content p {
+    color: #555;
+    font-size: 14px;
+}
+
+
+.icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+
+footer {
+    background-color: #0471ac;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Travel Tips</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="packages.html">Packages</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="booking.html">Booking</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<h2 class="main-title">Top Travel Tips</h2>
+
+<div class="tips-container">
+
+    <div class="tip-card">
+        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=800&q=60">
+        <div class="tip-content">
+            <div class="icon">🎒</div>
+            <h3>Packing Smart</h3>
+            <p>Roll your clothes to save space and avoid wrinkles. Always pack light and only essentials.</p>
+        </div>
+    </div>
+
+    <div class="tip-card">
+        <img src="https://picsum.photos/800/400" alt="Random Image">
+        <div class="tip-content">
+            <div class="icon">🗺️</div>
+            <h3>Plan Ahead</h3>
+            <p>Always research your destination and plan your itinerary before traveling.</p>
+        </div>
+    </div>
+
+    <div class="tip-card">
+        <img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?auto=format&fit=crop&w=800&q=60">
+        <div class="tip-content">
+            <div class="icon">💰</div>
+            <h3>Save Money</h3>
+            <p>Book early, compare prices, and look for discounts to save money.</p>
+        </div>
+    </div>
+
+    <div class="tip-card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60">
+        <div class="tip-content">
+            <div class="icon">🛡️</div>
+            <h3>Stay Safe</h3>
+            <p>Keep your documents safe and always be aware of your surroundings.</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 TourX Travel Agency</p>
+</footer>
+
+</body>
+</html>

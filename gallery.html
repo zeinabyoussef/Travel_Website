@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Explore World - Travel Agency</title>
+  <style>
+    :root {
+      --text-light: #1f1818;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+    }
+
+    header {
+      background-color: #0471ac;
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+
+    header nav {
+      margin-top: 10px;
+    }
+
+    header nav a {
+      color: white;
+      margin:15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    header nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero-section {
+      background: linear-gradient(to right, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.4)), url("./images/travel\ is\ life.jpg");
+      background-size: cover;
+      background-position: center;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-light);
+    }
+
+    main {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .gallery {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .gallery figure {
+      margin: 0;
+      text-align: center;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 20;
+      border-radius: 20px;
+      object-fit: cover;
+      display: block;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 1s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(2);
+    }
+
+    .gallery figcaption {
+      margin-top: 6px;
+      font-weight: bold;
+      color: #333;
+      font-size: 14px;
+    }
+
+    footer {
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Gallery</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="packages.html">Packages</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="booking.html">Booking</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+  </header>
+
+
+  <div class="gallery">
+    <figure>
+      <img src="./images/gallary/IMG_9463-min.jpg" alt="Venice, Italy">
+    </figure>
+    <figure>
+      <img src="./images/gallary/2.webp" alt="Amsterdam, Netherlands">
+    </figure>
+    <figure>
+      <img src="./images/gallary/3.jpg" alt="Vancouver, Canada">
+    </figure>
+    <figure>
+      <img src="./images/gallary/4.jpg" alt="London, UK">
+    </figure>
+    <figure>
+      <img src="./images/gallary/5.jpg" alt="Cairo, Egypt">
+    </figure>
+    <figure>
+      <img src="./images/gallary/6.avif" alt="Maldives">
+    </figure>
+    <figure>
+      <img src="./images/gallary/7.webp" alt="New York, USA">
+    </figure>
+    <figure>
+      <img src="./images/gallary/9.jpg" alt="Dubai, UAE">
+    </figure>
+    <figure>
+      <img src="./images/gallary/10.jpg" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/11.jpg" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/12.webp" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/13.jpg" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/14.jpg" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/15.webp" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/16.jpeg" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/17.jpg" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/18.webp" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/20.jpg" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/19.jpg" alt="Dubai, UAE">
+    </figure><figure>
+      <img src="./images/gallary/21.jpg" alt="Dubai, UAE">
+    </figure>
+  </div>  
+
+  <footer>
+    <p>&copy; 2026 Explore World Travel Agency</p>
+  </footer>
+
+</body>
+</html>

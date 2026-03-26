@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Booking - TourX</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+
+header {
+    background-color: #0471ac;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+
+h2 {
+    text-align: center;
+    color: #0471ac;
+    margin-top: 20px;
+}
+
+
+.form-container {
+    width: 420px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+
+.inline {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+
+.buttons {
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+.submit-btn {
+    background-color: #0471ac;
+    color: white;
+}
+
+.submit-btn:hover {
+    background-color: #035a8c;
+}
+
+
+.reset-btn {
+    background-color: #ccc;
+}
+
+.reset-btn:hover {
+    background-color: #aaa;
+}
+
+
+footer {
+    background-color: #0471ac;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  
+    <h1>Booking</h1>
+    
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="packages.html">Packages</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="booking.html">Booking</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<h2>Book Your Trip</h2>
+
+<div class="form-container">
+
+<form action="thanks.html" method="get">
+
+    <label>First Name</label>
+    <input type="text" name="fname" required>
+
+    <label>Last Name</label>
+    <input type="text" name="lname" required>
+
+    <label>Address</label>
+    <input type="text" name="address" required>
+
+    <label>Phone Number</label>
+    <input type="tel" name="phone" required>
+
+    <label>Choose Trip</label>
+    <select name="track" required>
+        <option value="">-- Select Trip --</option>
+        <option>Venice, Italy - 7 Days</option>
+        <option>Amsterdam - 5 Days</option>
+        <option>Vancouver - 6 Days</option>
+        <option>London - 4 Days</option>
+        <option>Cairo - 3 Days</option>
+    </select>
+
+    <label>Gender</label><br>
+    <div class="inline">
+        <input type="radio" name="gender" value="male" required> Male
+    </div>
+    <div class="inline">
+        <input type="radio" name="gender" value="female"> Female
+    </div>
+
+    <br><br>
+
+    <label>Hobbies</label><br>
+    <div class="inline">
+        <input type="checkbox" name="fav" value="Diving"> Diving
+    </div>
+    <div class="inline">
+        <input type="checkbox" name="fav" value="Shopping"> Shopping
+    </div>
+    <div class="inline">
+        <input type="checkbox" name="fav" value="Swimming"> Swimming
+    </div>
+    <div class="inline">
+        <input type="checkbox" name="fav" value="Camping"> Camping
+    </div>
+
+    <br><br>
+
+    <label>Notes</label>
+    <textarea name="desc" rows="4"></textarea>
+
+    <div class="buttons">
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="reset" class="reset-btn">Reset</button>
+    </div>
+
+</form>
+
+</div>
+
+<footer>
+    <p>© 2026 TourX Travel Agency</p>
+</footer>
+
+</body>
+</html>

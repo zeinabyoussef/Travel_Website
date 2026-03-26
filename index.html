@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Explore World - Travel Agency</title>
+  <style>
+    :root {
+      --text-light: #1f1818;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+    }
+
+    header {
+      background-color: #0471ac;
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+
+    header nav {
+      margin-top: 10px;
+    }
+
+    header nav a {
+      color: white;
+      margin:15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    header nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero-section {
+      background: linear-gradient(to right, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.4)), url("./images/travel\ is\ life.jpg");
+      background-size: cover;
+      background-position: center;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-light);
+    }
+
+    .hero-section h1 {
+      font-size: 10rem;
+      font-weight: bold;
+    }
+    .hero-overlay {
+  background-color: rgba(255, 255, 255, 0); 
+  color: rgba(255, 255, 255, 0.7);
+  border-radius: 60px;
+letter-spacing: 10px; 
+word-spacing: 90px;
+ font-style: italic;
+  max-width: 9000px;
+}
+
+    main {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .gallery figure {
+      margin: 0;
+      text-align: center;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 20px;
+      object-fit: cover;
+      display: block;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.07);
+    }
+
+    .gallery figcaption {
+      margin-top: 6px;
+      font-weight: bold;
+      color: #333;
+      font-size: 14px;
+    }
+
+    .search-box {
+      display:flex;
+      align-items: center;
+      background-color: white;
+      border: 3px solid #febb02;
+      border-radius: 10px;
+      padding: 10px;
+      width: fit-content;
+      margin: 30px auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .field-container {
+      display: flex;
+      align-items: center;
+      border: 1px solid #ddd;
+      padding: 8px 12px;
+      border-radius: 5px;
+      margin-right: 10px;
+      background-color: #fff;
+    }
+
+
+    .search-field {
+      border: none;
+      outline: none;
+      font-size: 14px;
+    }
+
+    .search-btn {
+      background-color: #0071c2;
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Explore the World</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="packages.html">Packages</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="booking.html">Booking</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <section class="hero-section">
+  <div class="hero-overlay">
+    <h1>Travel Is Life</h1>
+  </div>
+</section>
+
+  <main>
+    <h2>Welcome to Explore World</h2>
+    <p>Your trusted partner in discovering amazing destinations.</p>
+  </main>
+<div class="search-box">
+    <div class="field-container">
+      <input class="search-field" type="text" placeholder="Where are you going?">
+    </div>
+    <div class="field-container">
+      <input class="search-field" type="text" placeholder="Check-in — Check-out">
+    </div>
+    <button class="search-btn">Search</button>
+  </div> 
+  
+  <div class="gallery">
+    <figure>
+      <img src="./images/italy_venice.jpg" alt="Venice, Italy">
+      <figcaption>Venice, Italy - 7 Days</figcaption>
+      <figcaption>From $1000</figcaption>
+    </figure>
+    <figure>
+      <img src="./images/reflection-of-amsterdam.jpg" alt="Amsterdam, Netherlands">
+      <figcaption>Amsterdam - 5 Days</figcaption>
+      <figcaption>From $1200</figcaption>
+    </figure>
+    <figure>
+      <img src="./images/vancouver-canada-1024x683.avif" alt="Vancouver, Canada">
+      <figcaption>Vancouver - 6 Days</figcaption>
+      <figcaption>From $3000</figcaption>
+    </figure>
+    <figure>
+      <img src="./images/bigben.jpg" alt="London, UK">
+      <figcaption>London - 4 Days</figcaption>
+      <figcaption>From $1500</figcaption>
+    </figure>
+    <figure>
+      <img src="./images/pyramids.jpg" alt="Cairo, Egypt">
+      <figcaption>Cairo - 3 Days</figcaption>
+      <figcaption>From $800</figcaption>
+    </figure>
+    <figure>
+      <img src="./images/sea.webp" alt="Maldives">
+      <figcaption>Maldives - 8 Days</figcaption>
+      <figcaption>From $6000</figcaption>
+      <figcaption><span style="text-shadow: 2px 3px 6px red;">Full Board</span></figcaption>
+    </figure>
+    <figure>
+      <img src="./images/statueofibirty.jpg" alt="New York, USA">
+      <figcaption>New York - 5 Days</figcaption>
+      <figcaption>From $1000</figcaption>
+    </figure>
+    <figure>
+      <img src="./images/shutterstock_225821824.webp" alt="Dubai, UAE">
+      <figcaption>Dubai - 6 Days</figcaption>
+      <figcaption>From $1500</figcaption>
+    </figure>
+  </div>  
+
+  <footer>
+    <p>&copy; 2026 Explore World Travel Agency</p>
+  </footer>
+
+</body>
+</html>

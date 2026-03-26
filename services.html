@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Services - TourX</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+
+header {
+    background-color: #0471ac;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header nav {
+    margin-top: 10px;
+}
+
+header nav a {
+    margin: 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+
+.section-title {
+    text-align: center;
+    margin: 30px 0;
+    color: #0471ac;
+}
+
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: white;
+    width: 300px;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: scale(1.05);
+    background-color: #f0f8ff;
+}
+
+.service-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.service-card h3 {
+    margin: 10px 0;
+    color: #333;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+footer {
+    background-color: #0471ac;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <br>
+    <h1>Services</h1>
+    <br>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="packages.html">Packages</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="booking.html">Booking</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<main>
+
+    <h2 class="section-title">Our Services</h2>
+
+    <div class="services-container">
+
+        <div class="service-card">
+            <img src="images/flight.jpg" alt="Flights">
+            <h3>Flight Booking</h3>
+            <p>We help you book the best flights at the most affordable prices.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/gallary/hotel.png" alt="Hotels">
+            <h3>Hotel Reservation</h3>
+            <p>Choose from top hotels worldwide with great comfort and views.</p>
+        </div>
+
+        <div class="service-card">
+            <img src="images/bigben.jpg" alt="Tours">
+            <h3>Tour Packages</h3>
+            <p>Enjoy complete travel packages tailored to your needs and budget.</p>
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>© 2026 TourX Travel Agency - All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
